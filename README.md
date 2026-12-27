@@ -1,63 +1,61 @@
 # Guland: versão de teste
 
-Um jogo de cidade em 3D para celular Android: você começa com uma praça e algumas famílias, e a cidade cresce com as histórias delas.
+Um jogo de cidade em 3D para celular e tablet Android. Você passeia, brinca, constrói e conhece quem mora lá.
 
 **Experimentar sem medo de errar.**
 
 ## Baixar
 
-**[Baixar o Guland 0.1.5](https://github.com/robertosljunior/guland-testes/raw/main/guland-0.1.5.apk)** (67 MB, Android 7 ou mais novo, de 64 ou 32 bits)
+**[Baixar o Guland 0.2.0](https://github.com/robertosljunior/guland-testes/raw/main/guland-0.2.0.apk)** (75 MB, Android 7 ou mais novo, de 64 ou 32 bits)
 
 A primeira abertura demora mais do que as outras. Uma barra mostra quanto falta.
 
-Agora instala também em celular de 32 bits, como o Galaxy A11. Lá falta a visita entre dois aparelhos. Essa parte foi testada só no computador: quem tem um A11 é o primeiro a ver.
+Tudo aqui foi testado só no computador. **Quem instalar é o primeiro a ver em um aparelho de verdade**, e o Galaxy Tab A9 é o que mais interessa.
 
-## O que mudou na 0.1.5
+## A novidade: Cidade Exemplo
 
-- **Fechar ao entrar em uma casa** (Galaxy S20 FE): o jogo preparava dezenas de desenhos de uma vez na porta. Agora prepara tudo na abertura.
-- **Fechar logo depois da tela de início** (Moto G54): a placa de vídeo dele tem um defeito conhecido com a luz do jogo. Nela o jogo abre com uma luz mais simples, feita de outro jeito.
-- **Coluna, arbusto, árvore, poste e banco** barram o personagem. O que fica na frente dele vira transparente, sem sumir.
-- **Bicicleta que parecia uma sombra**, no Carteiro: virou uma marca de giz com "para aqui".
-- **Brincar livre**, na capa: tudo aberto, sem conta para pagar e sem tarefa. As histórias continuam em Começar uma cidade.
-- **Menos instrução**: a mão que ensina só aparece para quem ficou parado, não para o jogo e some a qualquer toque.
-- **Barra do alto sempre à vista**, com um olho que esconde e devolve todos os outros botões, e uma engrenagem que abre os Ajustes.
-- **Abertura mais calma**: a bicicleta para no pé enquanto o jogo faz a parte pesada, em vez de andar aos trancos.
-- Celular com pouca memória começa com o desenho mais leve. Dá para mudar em Ajustes, Luz e sombra.
-- Se o jogo fechar sozinho, a abertura seguinte usa um desenho mais simples, e o relato diz onde ele parou.
+Na capa, toque em **Cidade Exemplo**. É uma cidade inspirada em São Paulo, já pronta, com 10.000 moradores que trabalham, estudam e passeiam. Você cai na rua, em um sábado de manhã, ao lado da mesa de tampinhas do Tom.
 
-As duas primeiras correções foram feitas sem esses celulares na mão. **Quem tem um S20 FE ou um G54 é quem pode dizer se funcionou.**
+O que dá para fazer, sem ordem e sem obrigação:
+
+- **Zoológico** com dez bichos, para passear, fotografar e juntar figurinhas.
+- **Copa dos bairros**, **Grande Prêmio de Interlagos** de tampinhas e a **rampa** em que o seu rabisco vira manobra.
+- **Pedalinhos do Ibirapuera** e **a tartaruga da 23 de Maio**, a que chega antes dos carros.
+- **Desfile do Anhembi**, com as cores que você escolher, e um **teatro de bonecos** no Theatro.
+- **Festival do Mercadão**: misture o que quiser no tacho. Existe também a **torre de sorvete**.
+- **O céu de Guland**, no planetário, e a **luneta** da Cantareira.
+- Na rua: balões que fugiram, lanternas para acender, um piquenique que o vento levou, pipas nas árvores e a entrega da feira.
+
+Quer mandar na cidade? Toque em **Ver de cima**: dá para vender, construir e mudar rua. A chuva fica em **Caixa**, **Cidade**.
+
+## O que mais mudou
+
+- Os moradores dão a volta em árvore, poste, muro e banco.
+- Chove de verdade na rua, e as pessoas abrem o guarda-chuva.
+- Lojas têm marcas inventadas, como a sorveteria Ursorvete. Dá para desligar todas em **Ajustes**.
+- A abertura prepara menos coisas de uma vez.
 
 ## Instalar
 
-1. Abra o link acima no celular e toque no arquivo baixado.
+1. Abra o link acima no aparelho e toque no arquivo baixado.
 2. O Android pergunta se pode instalar deste lugar. Permita só para este arquivo.
 3. O Play Protect pode avisar que não conhece o aplicativo, porque ele não veio da loja.
-4. Quem já tinha uma versão de teste instala por cima. A cidade continua lá.
+4. Quem já tinha uma versão de teste instala por cima. As cidades continuam lá.
 
-O jogo não tem conta, propaganda nem compra, e nada sai do celular sozinho. A rede serve para a visita entre dois celulares, e a câmera, para ler o convite dela.
-
-## O que fazer
-
-Quinze minutos já ajudam muito.
-
-1. Toque em **Brincar livre** e mexa no que der vontade. Quem prefere uma história toca em **Começar uma cidade**.
-2. Ficou sem saber o que fazer? Toque no ponto de interrogação, **O que faço agora?**
-3. Toque em uma casa e em **Entrar**. Depois entre na padaria e na Prefeitura.
-4. Jogue uma brincadeira. A primeira é a da padaria.
-5. Toque em **Passear** e ande pela rua.
-6. Saia do jogo no meio de alguma coisa, abra de novo e toque em **Continuar**. A cidade tem que estar igual.
-7. Em **Ajustes**, toque em **Medir este aparelho** e deixe um minuto. A câmera passeia sozinha.
+O jogo não tem conta, propaganda nem compra, e nada sai do aparelho sozinho. A rede serve para a visita entre dois celulares, e a câmera, para ler o convite dela. As fotos do zoológico são do próprio jogo.
 
 ## O que contar
+
+A melhor prova é entregar a cidade para uma criança **sem explicar nada** e olhar: qual foi a primeira brincadeira, onde ela parou e o que quis repetir.
 
 Mesmo que tudo tenha dado certo, mande o relato: em **Ajustes**, toque em **Contar como foi o teste** e depois em **Copiar o relato**. Cole na conversa com quem mandou este link. O texto fala do aparelho e do jogo, sem nome de ninguém. Embaixo dele, escreva:
 
 - Onde você ficou perdido, e o que estava na tela.
 - O que travou, ficou lento ou fechou sozinho, e o que você tinha acabado de tocar.
-- Se o celular esquentou.
+- Se o aparelho esquentou.
 - O que foi divertido e o que deu preguiça.
 
-Foto da tela ajuda muito.
+Foto da tela ajuda muito. Em **Ajustes**, **Medir este aparelho** leva um minuto e diz se o desenho está leve o bastante.
 
 ## Se o jogo não abrir
 
@@ -67,4 +65,6 @@ Foto da tela ajuda muito.
 
 ## Conferir o arquivo
 
-`guland-0.1.5.apk`, sha256 `2ad6bc9b728158cc8e9d7ba96d27ec940385643e9c313a6f5396775e60bd82cc`
+`guland-0.2.0.apk`, sha256 `4ab498e7398c66c605a837c3371a484c05dc9eaf515d6aa84bc2fbb236214504`
+
+A versão anterior continua aqui: [guland-0.1.5.apk](https://github.com/robertosljunior/guland-testes/raw/main/guland-0.1.5.apk).
